@@ -1,0 +1,35 @@
+return {
+    Premium = {
+        ScriptStatus = "Updated"
+    },
+    Default = {
+        ScriptStatus = "Updated"
+    },
+    BLPaid = {
+        ScriptStatus = "WIP"
+    },
+    BLFree = {
+        ScriptStatus = "WIP"
+    },
+    MNC = {
+        ScriptStatus = "Updated"
+    },
+    MNCPaid = {
+        ScriptStatus = "Updated"
+    },
+    Rocitizens = {
+        ScriptStatus = "Updated"
+    },
+    RocitizensPaid = {
+        ScriptStatus = "Updated"
+    },
+    MRT = {
+        ScriptStatus = "WIP"
+    },
+    MRTPaid = {
+        ScriptStatus = "WIP"
+    },
+    BronxPaid = {
+        ScriptStatus = "Buggy"
+    }
+}
